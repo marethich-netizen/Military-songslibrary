@@ -1,0 +1,4 @@
+music/_bundled/
+__pycache__/
+*.pyc
+_site/
